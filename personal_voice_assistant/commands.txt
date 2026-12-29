@@ -1,0 +1,10 @@
+Personal Voice Assistant - example commands
+
+What time is it?
+What is the date?
+Weather
+Who is Ada Lovelace?
+Search Python tutorials
+Open Google
+Open YouTube
+Stop
